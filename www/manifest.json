@@ -1,0 +1,10 @@
+{
+  "name": "MotoScenic VN — Cung đường xe máy đẹp",
+  "short_name": "MotoScenic VN",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0284c7",
+  "orientation": "portrait",
+  "description": "Ứng dụng tìm tuyến xe máy ưu tiên cảnh đẹp (ven biển ĐT701/ĐT702, Đèo Cả - Vũng Rô, đèo núi Tây Nguyên) tích hợp Valhalla motorcycle và Google Maps."
+}
