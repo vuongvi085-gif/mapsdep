@@ -1,0 +1,8 @@
+{
+  "appId": "vn.motoscenic.app",
+  "appName": "MotoScenic VN",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
